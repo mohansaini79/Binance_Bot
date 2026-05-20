@@ -1,0 +1,77 @@
+# ============================================================
+# .gitignore  –  Binance Futures Testnet Trading Bot
+# ============================================================
+
+# ── Environment / Secrets ────────────────────────────────────
+.env
+*.env
+!.env.example
+
+# ── Python cache & bytecode ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# ── Virtual environments ─────────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Distribution / packaging ─────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+
+# ── Testing ──────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.coveragerc
+.tox/
+.nox/
+
+# ── Type checking ────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ── Logs ─────────────────────────────────────────────────────
+logs/*.log
+logs/*.log.*
+*.log
+
+# ── IDE / Editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── OS-specific ──────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Desktop.ini
+
+# ── Jupyter Notebooks ────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── uv / pip lock files ──────────────────────────────────────
+uv.lock
+pip-wheel-metadata/
+
+# ── Temporary files ──────────────────────────────────────────
+*.tmp
+*.bak
+*.orig
